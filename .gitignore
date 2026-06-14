@@ -1,0 +1,16 @@
+debug/
+release/
+bin/
+*.o
+*.obj
+*.exe
+*.dll
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+*.user
+object_script.*
+video/
+photo/
+database/

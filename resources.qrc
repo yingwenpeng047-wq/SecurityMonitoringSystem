@@ -1,0 +1,21 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/boom.png</file>
+        <file>images/tomato.png</file>
+        <file>images/openbg.jpg</file>
+        <file>images/openicon.png</file>
+        <file>images/setting.png</file>
+        <file>images/loginBg.png</file>
+        <file>images/loginicon.png</file>
+        <file>images/reginBg.jpg</file>
+        <file>images/reginicon.png</file>
+        <file>images/nosee.png</file>
+        <file>images/cansee.png</file>
+        <file>images/mainicon.png</file>
+        <file>images/mainlogo.png</file>
+        <file>images/fourchal.png</file>
+        <file>images/onechal.png</file>
+        <file>images/lastpage.png</file>
+        <file>images/nextpage.png</file>
+    </qresource>
+</RCC>
